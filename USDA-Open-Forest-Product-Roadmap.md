@@ -87,7 +87,7 @@
 * Christmas permits are in the ePermits system
 * All critical workflows are represented in the ePermits system
 ## **Metrics**
-* # of permits issued via Open Forest vs current medium. Equivalent to # of trips saved
+* Number of permits issued via Open Forest vs current medium. Equivalent to # of trips saved
 * Permit administration time saved
 * Customer time saved
 ## **Features**
@@ -107,7 +107,7 @@
 * Non-commercial & temporary outfitter guide permit types are in the ePermits system
 * All critical workflows are represented in the ePermits system
 ## **Metrics**
-* # of permits issued via Open Forest vs current medium
+* Number of permits issued via Open Forest vs current medium
 * New Relic Metrics
 * Permit administration time saved
 * Customer time saved
@@ -132,8 +132,8 @@
 * Reduce the workload for employees involved in the permitting process, so they can spend their time better serving the public, the land, and the agency
 * Drive related business process improvement
 ## **Metrics**
-* # of forests using the app
-* # of permits issued via Open Forest vs current medium
+* Number of forests using the app
+* Number of permits issued via Open Forest vs current medium
 * Permit administration time saved
 * Customer time saved
 ## **Features**
@@ -206,7 +206,7 @@
 * Reduce the workload for employees involved in the permitting process, so they can spend their time better serving the public, the land, and the agency
 * Drive related business process improvement
 ## **Metrics**
-* # of permits issued via Open Forest vs current medium
+* Number of permits issued via Open Forest vs current medium
 * Permit administration time saved
 * Customer time saved
 ## **Features**
