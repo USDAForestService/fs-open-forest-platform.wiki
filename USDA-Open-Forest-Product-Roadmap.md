@@ -59,7 +59,7 @@
 * Middlelayer API
 * GSA gSuite email
 
-# **Release: MBS NF Special Uses in Beta**
+# [**Release: MBS NF Special Uses in Beta**](https://github.com/18F/fs-permit-platform/pulls#reports?report=release)
 ***
 ## **Goals**
 * Pilot forest can use the Open Forest Systems
