@@ -1,6 +1,6 @@
 | Release Name  | Status |
 | ------------- | ------------- |
-| [Middle Layer API[(https://github.com/18F/fs-permit-platform/wiki/USDA-Open-Forest-Product-Roadmap#release-middle-layer-api)  | Complete  |
+| [Middle Layer API](https://github.com/18F/fs-permit-platform/wiki/USDA-Open-Forest-Product-Roadmap#release-middle-layer-api)  | Complete  |
 | Special Uses Intake Module  | Complete  |
 | Christmas Tree Module  | Complete  |
 | MBS NF Special Uses in Beta  | In Progress  |
