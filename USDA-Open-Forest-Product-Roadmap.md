@@ -2,7 +2,15 @@
 | ------------- | ------------- |
 | Middle Layer API  | Complete  |
 | Special Uses Intake Module  | Complete  |
-
+| Christmas Tree Module  | Complete  |
+| MBS NF Special Uses in Beta  | In Progress  |
+| Christmas Trees in Pilot  | In Progress  |
+| MBS NF Special Uses in Production  | Committed  |
+| Scale Up to Include Additional Field Units  | Committed  |
+| Allow More Permit Types  | Forecast  |
+| On-board Additional Forests  | Forecast  |
+| Allow More & Extend Business Workflows | Forecast  |
+| SUDS Redesign Integration | Forecast  |
 
 # **Release: Middle Layer API**
 ***
