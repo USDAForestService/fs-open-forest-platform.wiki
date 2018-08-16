@@ -91,6 +91,7 @@
 * Permit administration time saved
 * Customer time saved
 ## **Features**
+* Point of Sales System Shopping Cart
 * Christmas Tree Permit Payment
 * Christmas Tree Permit Printing
 * Business Intelligence (Reporting)
