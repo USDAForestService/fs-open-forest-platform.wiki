@@ -1,16 +1,16 @@
 | Release Name  | Status |
 | ------------- | ------------- |
 | [Middle Layer API](https://github.com/18F/fs-permit-platform/wiki/USDA-Open-Forest-Product-Roadmap#release-middle-layer-api)  | Complete  |
-| Special Uses Intake Module  | Complete  |
-| Christmas Tree Module  | Complete  |
-| MBS NF Special Uses in Beta  | In Progress  |
-| Christmas Trees in Pilot  | In Progress  |
-| MBS NF Special Uses in Production  | Committed  |
-| Scale Up to Include Additional Field Units  | Committed  |
-| Allow More Permit Types  | Forecast  |
-| On-board Additional Forests  | Forecast  |
-| Allow More & Extend Business Workflows | Forecast  |
-| SUDS Redesign Integration | Forecast  |
+| [Special Uses Intake Module](https://github.com/18F/fs-permit-platform/wiki/USDA-Open-Forest-Product-Roadmap#release-special-uses-intake-module)  | Complete  |
+| [Christmas Tree Module](https://github.com/18F/fs-permit-platform/wiki/USDA-Open-Forest-Product-Roadmap#release-christmas-tree-module)  | Complete  |
+| [MBS NF Special Uses in Beta](https://github.com/18F/fs-permit-platform/wiki/USDA-Open-Forest-Product-Roadmap#release-mbs-nf-special-uses-in-beta)  | In Progress  |
+| [Christmas Trees in Pilot](https://github.com/18F/fs-permit-platform/wiki/USDA-Open-Forest-Product-Roadmap#release-christmas-trees-in-pilot)  | In Progress  |
+| [MBS NF Special Uses in Production](https://github.com/18F/fs-permit-platform/wiki/USDA-Open-Forest-Product-Roadmap#release-mbs-nf-special-uses-in-production)  | Committed  |
+| [Scale Up to Include Additional Field Units](https://github.com/18F/fs-permit-platform/wiki/USDA-Open-Forest-Product-Roadmap#release-scale-up-to-include-additional-field-units)  | Committed  |
+| [Allow More Permit Types](https://github.com/18F/fs-permit-platform/wiki/USDA-Open-Forest-Product-Roadmap#release-allow-more-permit-types)  | Forecast  |
+| [On-board Additional Forests](https://github.com/18F/fs-permit-platform/wiki/USDA-Open-Forest-Product-Roadmap#release-on-board-additional-forests)  | Forecast  |
+| [Allow More & Extend Business Workflows](https://github.com/18F/fs-permit-platform/wiki/USDA-Open-Forest-Product-Roadmap#release-allow-more--extend-business-workflows) | Forecast  |
+| [SUDS Redesign Integration](https://github.com/18F/fs-permit-platform/wiki/USDA-Open-Forest-Product-Roadmap#release-suds-redesign-integration) | Forecast  |
 
 # **Release: Middle Layer API**
 ***
