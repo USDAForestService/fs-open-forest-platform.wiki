@@ -80,7 +80,7 @@
 * Roles
 * eAuth & Login.gov
 
-# [**Release: Christmas Trees in Pilot**](https://github.com/18F/fs-permit-platform/pulls#reports?report=release)
+# [**Release: Christmas Trees in Pilot**](https://github.com/18F/fs-permit-platform/pulls#reports?report=release&release=5b5a5745ad2362721e25edce)
 ***
 ## **Goals**
 * Pilot forests can use the Open Forest Systems
