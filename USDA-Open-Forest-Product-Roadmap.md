@@ -1,3 +1,9 @@
+| Release Name  | Status |
+| ------------- | ------------- |
+| Middle Layer API  | Complete  |
+| Special Uses Intake Module  | Complete  |
+
+
 # **Release: Middle Layer API**
 ***
 ## **Goals**
