@@ -29,6 +29,9 @@
 | [Allow More & Extend Business Workflows](https://github.com/18F/fs-permit-platform/wiki/USDA-Open-Forest-Product-Roadmap#release-allow-more--extend-business-workflows) | Forecast  |
 | [SUDS Redesign Integration](https://github.com/18F/fs-permit-platform/wiki/USDA-Open-Forest-Product-Roadmap#release-suds-redesign-integration) | Forecast  |
 
+## [**Approved Open Forest Architecture**](https://github.com/18F/fs-online-permitting/wiki/Ongoing-site-architecture)
+***
+
 # **Release: Middle Layer API**
 ***
 ## **Goals**
