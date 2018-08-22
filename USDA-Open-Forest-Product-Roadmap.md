@@ -73,7 +73,7 @@
 * Middlelayer API
 * GSA gSuite email
 
-# [**Release: MBS NF Special Uses in Beta**](https://github.com/18F/fs-permit-platform/pulls#reports?report=release&release=5b5a569dad2362721e25eda8)
+# **Release: MBS NF Special Uses in Beta**
 ***
 ## **Goals**
 * Pilot forest can use the Open Forest Systems
@@ -89,12 +89,12 @@
 * Temporary Outfitter Guide Permit
 ## **Key Activities**
 * 
-## Status: **In Progress**
+## Status: [**In Progress**](https://github.com/18F/fs-permit-platform/pulls#reports?report=release&release=5b5a569dad2362721e25eda8)
 ## **Key Dependencies**
 * Roles
 * eAuth & Login.gov
 
-# [**Release: Christmas Trees in Pilot**](https://github.com/18F/fs-permit-platform/pulls#reports?report=release&release=5b5a5745ad2362721e25edce)
+# **Release: Christmas Trees in Pilot**
 ***
 ## **Goals**
 * Pilot forests can use the Open Forest Systems
@@ -111,7 +111,7 @@
 * Business Intelligence (Reporting)
 ## **Key Activities**
 * 
-## Status: **In Progress**
+## Status: [**In Progress**](https://github.com/18F/fs-permit-platform/pulls#reports?report=release&release=5b5a5745ad2362721e25edce)
 ## **Key Dependencies**
 * Pay.gov
 
