@@ -93,7 +93,8 @@
 * Non-commercial Permit
 * Temporary Outfitter Guide Permit
 ## **Key Activities**
-* 
+* Completion of minimum viable product
+* On-board pilot users for testing
 ## Status: [**In Progress**](https://github.com/18F/fs-permit-platform/pulls#reports?report=release&release=5b5a569dad2362721e25eda8)
 
 # **Release: Christmas Trees in Pilot**
@@ -112,7 +113,8 @@
 * Christmas Tree Permit Printing
 * Business Intelligence (Reporting)
 ## **Key Activities**
-* 
+* Completion of minimum viable product
+* On-board pilot users for testing
 ## Status: [**In Progress**](https://github.com/18F/fs-permit-platform/pulls#reports?report=release&release=5b5a5745ad2362721e25edce)
 
 # **Release: MBS NF Special Uses in Production**
@@ -156,61 +158,43 @@
 # **Release: Allow More Permit Types**
 ***
 ## **Goals**
-* All forests can use the Open Forest System
-* Additional permit types are in the ePermits system
-* Provide the public with more flexible and online options for obtaining permits to use their public lands
-* Provide faster, more usable service to the public
-* Eliminate doubt and uncertainty during the permitting process
-* Standardize aspects of the permitting program across forests, resulting in an experience that is perceived as more fair
-* Reduce the workload for employees involved in the permitting process, so they can spend their time better serving the public, the land, and the agency
-* Drive related business process improvement
+* Expand Open Forest Capabilities to include additional permit types.
 ## **Metrics**
 * Dependent on permit types chosen
 ## **Features**
-* Apply for additional USFS permit offerings (TBD) 
+* Apply for additional USFS permit offerings 
 ## **Key Activities**
-* 
+* To be determined
 ## Status: **Forecast** 
 
 # **Release: On-board Additional Forests**
 ***
 ## **Goals**
 * All forests can use the Open Forest System
-* Additional permit types are in the ePermits system
-* Provide the public with more flexible and online options for obtaining permits to use their public lands
-* Provide faster, more usable service to the public
-* Eliminate doubt and uncertainty during the permitting process
-* Standardize aspects of the permitting program across forests, resulting in an experience that is perceived as more fair
-* Reduce the workload for employees involved in the permitting process, so they can spend their time better serving the public, the land, and the agency
-* Drive related business process improvement
 ## **Metrics**
 * Dependent on permit types chosen
 * Dependent on discovery research
 ## **Features**
 * Apply for additional USFS permit offerings 
 ## **Key Activities**
-* 
+* To be determined
 ## Status: **Forecast**
 
 # **Release: Allow More & Extend Business Workflows**
 ***
 ## **Goals**
-* All forests can use the Open Forest System
-* Additional permit types are in the ePermits system
 * Provide the public with more flexible and online options for obtaining permits to use their public lands
 * Provide faster, more usable service to the public
-* Eliminate doubt and uncertainty during the permitting process
-* Standardize aspects of the permitting program across forests, resulting in an experience that is perceived as more fair
 * Reduce the workload for employees involved in the permitting process, so they can spend their time better serving the public, the land, and the agency
-* Drive related business process improvement
 ## **Metrics**
 * Number of permits issued via Open Forest vs current medium
 * Permit administration time saved
 * Customer time saved
 ## **Features**
 * Apply for additional USFS permit offerings
+* Automated workflows
 ## **Key Activities**
-* 
+* To be determined
 ## Status: **Forecast**
 
 # **Release: SUDS Redesign Integration**
@@ -218,9 +202,9 @@
 ## **Goals**
 * Boundaryless information flow b/w Open Forest and next generation SUDS
 ## **Metrics**
-* TBD
+* To be determined
 ## **Features**
-* Open Forest Data Integration with NexGen SUDS
+* Open Forest Data Integration with next generations SUDS
 ## **Key Activities**
-* 
+* To be determined
 ## Status: **Forecast**  
