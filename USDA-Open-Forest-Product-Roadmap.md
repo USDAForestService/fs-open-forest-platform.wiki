@@ -45,9 +45,6 @@
 * Project Wiki
 * Stakeholder Mgmt
 ## Status: **Complete**
-## **Key Dependencies**
-* Legacy SUDS
-* Cloud.gov
 
 # **Release: Special Uses Intake Module**
 ***
@@ -64,12 +61,6 @@
 * User Testing
 * Stakeholder Management
 ## Status: **Complete**
-## **Key Dependencies**
-* Legacy SUDS
-* Cloud.gov
-* eAuth, Login.gov
-* Middlelayer API
-* GSA gSuite email
 
 # **Release: Christmas Tree Module**
 *** 
@@ -86,12 +77,6 @@
 * Demo release
 * Usability Testing
 ## Status: **Complete**
-## **Key Dependencies**
-* Pay.gov
-* Cloud.gov
-* eAuth, Login.gov
-* Middlelayer API
-* GSA gSuite email
 
 # **Release: MBS NF Special Uses in Beta**
 ***
@@ -110,9 +95,6 @@
 ## **Key Activities**
 * 
 ## Status: [**In Progress**](https://github.com/18F/fs-permit-platform/pulls#reports?report=release&release=5b5a569dad2362721e25eda8)
-## **Key Dependencies**
-* Roles
-* eAuth & Login.gov
 
 # **Release: Christmas Trees in Pilot**
 ***
@@ -132,8 +114,6 @@
 ## **Key Activities**
 * 
 ## Status: [**In Progress**](https://github.com/18F/fs-permit-platform/pulls#reports?report=release&release=5b5a5745ad2362721e25edce)
-## **Key Dependencies**
-* Pay.gov
 
 # **Release: MBS NF Special Uses in Production**
 ***
@@ -152,9 +132,6 @@
 ## **Key Activities**
 *  
 ## Status: **Committed**
-## **Key Dependencies**
-* Roles
-* eAuth & Login.gov
 
 # **Release: Scale Up to Include Additional Field Units**
 ***
@@ -181,10 +158,6 @@
 ## **Key Activities**
 * 
 ## Status: **Forecast**
-## **Key Dependencies**
-* Design Researcher
-* Dev Team
-* PaaS Solution (move off of Cloud.gov)
 
 # **Release: Allow More Permit Types**
 ***
@@ -203,9 +176,7 @@
 * Apply for additional USFS permit offerings (TBD) 
 ## **Key Activities**
 * 
-## Status: **Forecast**
-## **Key Dependencies**
-* 
+## Status: **Forecast** 
 
 # **Release: On-board Additional Forests**
 ***
@@ -226,8 +197,6 @@
 ## **Key Activities**
 * 
 ## Status: **Forecast**
-## **Key Dependencies**
-* Design Researcher
 
 # **Release: Allow More & Extend Business Workflows**
 ***
@@ -249,8 +218,6 @@
 ## **Key Activities**
 * 
 ## Status: **Forecast**
-## **Key Dependencies**
-*  
 
 # **Release: SUDS Redesign Integration**
 ***
@@ -262,6 +229,4 @@
 * Open Forest Data Integration with NexGen SUDS
 ## **Key Activities**
 * 
-## Status: **Forecast**
-## **Key Dependencies**
-*   
+## Status: **Forecast**  
