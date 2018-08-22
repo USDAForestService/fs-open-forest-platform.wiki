@@ -1,7 +1,7 @@
 # **Product Vision**
 **FOR** U.S. Citizens, USDA Partners, and Private Industry
 
-**WHO** applies for an USFS permit
+**WHO** applies for a USFS permit
 
 **THE** Open Forest Product
 
