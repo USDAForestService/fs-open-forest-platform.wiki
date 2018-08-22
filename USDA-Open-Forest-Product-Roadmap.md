@@ -7,7 +7,7 @@
 
 **IS A** two-way interaction-focused online application
 
-**THAT** provides self-service permitting
+**THAT** provides end-to-end online permitting
 
 **UNLIKE** the current inconsistent and restrictive manual process
 
