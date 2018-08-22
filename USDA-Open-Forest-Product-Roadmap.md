@@ -81,9 +81,9 @@
 # **Release: MBS NF Special Uses in Beta**
 ***
 ## **Goals**
-* Pilot forest can use the Open Forest Systems
-* Non-commercial & temporary outfitter guide permit types are in the ePermits system
-* All critical workflows are represented in the ePermits system
+* Pilot forest can use the Open Forest system
+* Non-commercial & temporary outfitter guide permit types are in the Open Forest system
+* All critical workflows are represented in the Open Forest system
 ## **Metrics**
 * Usability
 * Bugs Identified & Resolved
@@ -99,9 +99,9 @@
 # **Release: Christmas Trees in Pilot**
 ***
 ## **Goals**
-* Pilot forests can use the Open Forest Systems
-* Christmas permits are in the ePermits system
-* All critical workflows are represented in the ePermits system
+* Pilot forests can use the Open Forest system
+* Christmas permits are in the Open Forest system
+* All critical workflows are represented in the Open Forest system
 ## **Metrics**
 * Number of permits issued via Open Forest vs current medium. Equivalent to # of trips saved
 * Permit administration time saved
@@ -118,45 +118,39 @@
 # **Release: MBS NF Special Uses in Production**
 ***
 ## **Goals**
-* Pilot forest can use the Open Forest Systems
-* Non-commercial & temporary outfitter guide permit types are in the ePermits system
-* All critical workflows are represented in the ePermits system
+* Pilot forest can use the Open Forest system
+* Non-commercial & temporary outfitter guide permit types are in the Open Forest system
+* All critical workflows are represented in the Open Forest system
 ## **Metrics**
 * Number of permits issued via Open Forest vs current medium
-* New Relic Metrics
+* Application performance metrics
 * Permit administration time saved
 * Customer time saved
 ## **Features**
-* Non-commercial Permit
-* Temporary Outfitter Guide Permit
+* Members of the public can submit Non-commercial and Temporary Outfitter Guide permits
+* Online interaction between customers and USFS special use administrators for applying, review, and issuance of permits
 ## **Key Activities**
-*  
+* Outreach and promotion of Open Forest
+* Transfer operations and maintenance to USDA EAS
+* Approve Authority to Operate (ATO)
 ## Status: **Committed**
 
 # **Release: Scale Up to Include Additional Field Units**
 ***
 ## **Goals**
 * Additional forests can use the Open Forest System
-* Provide the public with more flexible and online options for obtaining permits to use their public lands
-* Provide faster, more usable service to the public
-* Eliminate doubt and uncertainty during the permitting process
-* Standardize aspects of the permitting program across forests, resulting in an experience that is perceived as more fair
-* Reduce the workload for employees involved in the permitting process, so they can spend their time better serving the public, the land, and the agency
-* Drive related business process improvement
 ## **Metrics**
 * Number of forests using the app
 * Number of permits issued via Open Forest vs current medium
 * Permit administration time saved
 * Customer time saved
 ## **Features**
-* Non-commercial Permit
-* Temporary Outfitter Guide Permit
-* Christmas Tree Permit
-* User Management Tools/Workflows
-* Improved Site Navigation
-* Reporting
+* Members of the public can submit Non-commercial, Temporary Outfitter Guide, and Christmas Tree permits
+* Online interaction between customers and USFS special use administrators for applying, review, and issuance of permits
 ## **Key Activities**
-* 
+* Outreach and promotion 
+* On-board additional Forests to use Open Forest
+* Research and design new features (User management workflows, enhanced site navigation to route customers to proper Forest and permit type, and reporting)
 ## Status: **Forecast**
 
 # **Release: Allow More Permit Types**
