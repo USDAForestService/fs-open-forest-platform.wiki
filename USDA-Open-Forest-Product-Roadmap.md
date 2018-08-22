@@ -23,7 +23,7 @@
 | [MBS NF Special Uses in Beta](https://github.com/18F/fs-permit-platform/wiki/USDA-Open-Forest-Product-Roadmap#release-mbs-nf-special-uses-in-beta)  | [**In Progress**](https://github.com/18F/fs-permit-platform#reports?report=release&release=5b5a569dad2362721e25eda8)  |
 | [Christmas Trees in Pilot](https://github.com/18F/fs-permit-platform/wiki/USDA-Open-Forest-Product-Roadmap#release-christmas-trees-in-pilot)  | [**In Progress**](https://github.com/18F/fs-permit-platform#reports?report=release&release=5b5a5745ad2362721e25edce)  |
 | [MBS NF Special Uses in Production](https://github.com/18F/fs-permit-platform/wiki/USDA-Open-Forest-Product-Roadmap#release-mbs-nf-special-uses-in-production)  | Committed  |
-| [Scale Up to Include Additional Field Units](https://github.com/18F/fs-permit-platform/wiki/USDA-Open-Forest-Product-Roadmap#release-scale-up-to-include-additional-field-units)  | Forecast  |
+| [Scale Up to Include Additional Forests](https://github.com/18F/fs-permit-platform/wiki/USDA-Open-Forest-Product-Roadmap#release-scale-up-to-include-additional-field-units)  | Forecast  |
 | [Allow More Permit Types](https://github.com/18F/fs-permit-platform/wiki/USDA-Open-Forest-Product-Roadmap#release-allow-more-permit-types)  | Forecast  |
 | [On-board Additional Forests](https://github.com/18F/fs-permit-platform/wiki/USDA-Open-Forest-Product-Roadmap#release-on-board-additional-forests)  | Forecast  |
 | [Allow More & Extend Business Workflows](https://github.com/18F/fs-permit-platform/wiki/USDA-Open-Forest-Product-Roadmap#release-allow-more--extend-business-workflows) | Forecast  |
@@ -137,7 +137,7 @@
 * Approve Authority to Operate (ATO)
 ## Status: **Committed**
 
-# **Release: Scale Up to Include Additional Field Units**
+# **Release: Scale Up to Include Additional Forests**
 ***
 ## **Goals**
 * Additional forests can use the Open Forest System
