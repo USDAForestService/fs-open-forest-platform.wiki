@@ -5,7 +5,7 @@
 
 **THE** Open Forest Product
 
-**IS A** two-way interaction-focuses online application
+**IS A** two-way interaction-focused online application
 
 **THAT** provides self-service permitting
 
