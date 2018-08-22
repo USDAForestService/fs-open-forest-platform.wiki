@@ -1,11 +1,18 @@
 # **Open Forest Product Vision**
 **FOR** U.S. Citizens, USDA Partners, and Private Industry
+
 **WHO** applies for an USFS permit
+
 **THE** Open Forest Product
+
 **IS A** two-way interaction-focuses online application
+
 **THAT** provides self-service permitting
+
 **UNLIKE** the current inconsistent and restrictive manual process
+
 **OUR SOLUTION** focuses on customer service and experience
+
 ***
 
 | Release Name  | Status |
