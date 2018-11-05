@@ -1,1 +1,0 @@
-[Project Wiki (Home Page)](https://github.com/18F/fs-open-forest/wiki)
