@@ -1,1 +1,1 @@
-Welcome to the fs-open-forest-platform wiki!
+If you arrived here, you were likely looking for the [Open Forest Project Wiki (Home Page)](https://github.com/18F/fs-open-forest/wiki)
