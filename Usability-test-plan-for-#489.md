@@ -15,7 +15,7 @@
 |:--------------------------------------------------|:--------------------------------------------------------------------------------------------------------------|
 |**Evaluate**<br>Email verification                |Did you enter your email correctly before pay.gov / Did you receive an email with your permit?                                                    |
 |**Evaluate**<br>Confirmation                             |After pay.gov, were you able to see if your email was correct on the confirmation page?                                                  |
-|**Research**<br>Reporting                          |Do the LEOs think the reporting is useful?<br>What other systems or reports do LEOs need to use?               |
+|**Research**<br>Reporting                          |  |
 |**Task:**<br>Permit form                   |Could you walk me through how you would apply for Christmas tree permit at Arapahoe Roosevelt?                                                        |
 |**Task:**<br>Confirmation page                 |On the confirmation page, can you tell me how you would get a copy of your permit?                   |
 |**Wrap-Up**                                        |Did you receive an email with your permit?                                                        |
