@@ -11,14 +11,13 @@
 
 ### Goals / Questions
 
-|**Goals**                                          |**Questions**                                                                                                  |
+|**Goals**                                        |** Research Questions**                                                                                                  |
 |:--------------------------------------------------|:--------------------------------------------------------------------------------------------------------------|
-|**Evaluate**<br>Email verification                |Did you enter your email correctly before pay.gov / Did you receive an email with your permit?                                                    |
-|**Evaluate**<br>Confirmation                             |After pay.gov, were you able to see if your email was correct on the confirmation page?                                                  |
-|**Research**<br>Reporting                          |  |
-|**Task:**<br>Permit form                   |Could you walk me through how you would apply for Christmas tree permit at Arapahoe Roosevelt?                                                        |
-|**Task:**<br>Confirmation page                 |On the confirmation page, can you tell me how you would get a copy of your permit?                   |
-|**Wrap-Up**                                        |Did you receive an email with your permit?                                                        |
-|                                                   |Do you have a copy of your permit on your computer?                                                              |
-|                                                   |What is your overall feeling about the clarity of this permit process?                                                               |               
-
+|**Main Goal**<br>                |Lisa enter the enter goal in 1-2 sentences
+|**Research Question**<br>1                |Enter the main question                              |
+|**Research Question**<br>2                |Enter the main question 
+|**Research Question**<br>3                |Enter the main question 
+|**Research Question**<br>4                |Enter the main question 
+|**Research Question**<br>5                |Enter the main question 
+|**Link to test script**                                        |Add link here                                                   |
+|                                                  
