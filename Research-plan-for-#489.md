@@ -9,15 +9,18 @@
 ### Participants 
 4 participants who have never tried to buy a Christmas tree from the permitting site.   
 
-### Goals / Questions
+### Goals
+* Objective 1
+* Objective 2
 
-|**Goals**                                        |** Research Questions**                                                                                                  |
+### Research Questions
+
+|**Research Question**                                        |                                                                                                |
 |:--------------------------------------------------|:--------------------------------------------------------------------------------------------------------------|
-|**Main Goal**<br>                |Lisa enter the enter goal in 1-2 sentences
-|**Research Question**<br>1                |Enter the main question                              |
-|**Research Question**<br>2                |Enter the main question 
-|**Research Question**<br>3                |Enter the main question 
-|**Research Question**<br>4                |Enter the main question 
-|**Research Question**<br>5                |Enter the main question 
+|**1**<br>               |Enter the main question                              |
+|**2**<br>                |Enter the main question 
+|**3**<br>                |Enter the main question 
+|**4**<br>               |Enter the main question 
+|**5**<br>               |Enter the main question 
 |**Link to test script**                                        |Add link here                                                   |
 |                                                  
