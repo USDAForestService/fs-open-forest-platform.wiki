@@ -4,8 +4,8 @@
 This study involves testing different content flow strategies for the Special Use permit website to see that the right amount of content surfaces at the appropriate time, resulting in faster, more efficient, and better decision-making by the prospective special use permit applicant.
 
 ## Test session details
-●	5 outfitter participants 
-○	no non-commercial testers available which may have skewed the data slightly. conclusions taking this into consideration
+5 outfitter participants 
+no non-commercial testers available which may have skewed the data slightly. conclusions taking this into consideration
 ●	5 total testing sessions performed 
 ○	A/B —2 designs tested
 ●	Outfitter testers were professional outfitters and/or instructors who were found through product owner Amber Sprinkle’s contact list.
