@@ -16,8 +16,8 @@ Session overview.
 
 Each tester was given two scenarios per session as noted below. Scenario’s were given alternative for each of the five sessions:
 
-●	Scenario One: Outfitter persona —Site A, then Non-commercial persona —Site B
-●	Scenario Two: Non-commercial persona —Site B, then Outfitter persona —Site A            
+* Scenario One: Outfitter persona —Site A, then Non-commercial persona —Site B
+* Scenario Two: Non-commercial persona —Site B, then Outfitter persona —Site A            
 
 ## General Outcome
 
