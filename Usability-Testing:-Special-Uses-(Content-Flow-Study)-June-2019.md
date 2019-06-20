@@ -4,6 +4,7 @@
 This study involves testing different content flow strategies for the Special Use permit website to see that the right amount of content surfaces at the appropriate time, resulting in faster, more efficient, and better decision-making by the prospective special use permit applicant.
 
 Menu:
+
 [General Outcome](https://github.com/18F/fs-open-forest-platform/wiki/Usability-Testing%3A-Special-Uses-%28Content-Flow-Study%29-June-2019/_edit#general-outcome)
 
 [Results and Insights](https://github.com/18F/fs-open-forest-platform/wiki/Usability-Testing%3A-Special-Uses-%28Content-Flow-Study%29-June-2019/_edit#results-and-insights)
