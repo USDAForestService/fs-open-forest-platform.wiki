@@ -91,13 +91,13 @@ Left navigation menu not used - new solution for long detail page.
 # Recommendations
 ## LANDING
 * Pain point 1: Can’t access Apply button from landing page—makes it hard for a returning applicant who doesn’t need to read details to apply quickly without clicking to another page
-** Possible solution: Give the option of two buttons on the landing page (Learn More and Apply) like site A
+1. Possible solution: Give the option of two buttons on the landing page (Learn More and Apply) like site A
 
-* Pain point 2: Participants noted a preference for less-is-more content and preferred bulleted text and non-italics on the landing
-** Possible solution: Use the copy and styling of site B for home page content but make it bulleted for each item to make it easy to scan, and add length of time it takes, and what they need
+* Pain point 2: Participants noted a preference for less-is-more content and preferred bulleted text and non-italics on the landing.
+> Possible solution: Use the copy and styling of site B for home page content but make it bulleted for each item to make it easy to scan, and add length of time it takes, and what they need
 
 * Pain point 3: The use of Open Forest and Special Use Permits still unclear and could be clarified
-** Possible solution:  Add Open Forest to top banner, and write a short two sentences about Open Forest and the plan on the page someplace.
+1. ** Possible solution:  Add Open Forest to top banner, and write a short two sentences about Open Forest and the plan on the page someplace.
 ** Possible solution: Add “Special use permits” as the title of the page
 
 ## DETAILS PAGES
