@@ -60,8 +60,8 @@ Left navigation menu not used - new solution for long detail page.
 ## Site A 
 ### Landing Page
 * Once lead to read content the following comments were made
-** Both the time the application takes and the things you need to apply were important and appreciated.
-** Other details were lost in the paragraph and hard to read in italic (image very pixelated because it’s an image twice reproduced so made this difficult to assess). 
+* Both the time the application takes and the things you need to apply were important and appreciated.
+* Other details were lost in the paragraph and hard to read in italic (image very pixelated because it’s an image twice reproduced so made this difficult to assess). 
 
 ## Site B
 ### Landing Page
