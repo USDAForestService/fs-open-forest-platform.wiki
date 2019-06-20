@@ -90,29 +90,29 @@ Left navigation menu not used - new solution for long detail page.
 
 # Recommendations
 ## LANDING
-* Pain point 1: Can’t access Apply button from landing page—makes it hard for a returning applicant who doesn’t need to read details to apply quickly without clicking to another page
-1. Possible solution: Give the option of two buttons on the landing page (Learn More and Apply) like site A
+> Pain point 1: Can’t access Apply button from landing page—makes it hard for a returning applicant who doesn’t need to read details to apply quickly without clicking to another page
+* Possible solution: Give the option of two buttons on the landing page (Learn More and Apply) like site A
 
-* Pain point 2: Participants noted a preference for less-is-more content and preferred bulleted text and non-italics on the landing.
-> Possible solution: Use the copy and styling of site B for home page content but make it bulleted for each item to make it easy to scan, and add length of time it takes, and what they need
+> Pain point 2: Participants noted a preference for less-is-more content and preferred bulleted text and non-italics on the landing.
+* Possible solution: Use the copy and styling of site B for home page content but make it bulleted for each item to make it easy to scan, and add length of time it takes, and what they need
 
-* Pain point 3: The use of Open Forest and Special Use Permits still unclear and could be clarified
-1. ** Possible solution:  Add Open Forest to top banner, and write a short two sentences about Open Forest and the plan on the page someplace.
-** Possible solution: Add “Special use permits” as the title of the page
+> Pain point 3: The use of Open Forest and Special Use Permits still unclear and could be clarified
+* Possible solution:  Add Open Forest to top banner, and write a short two sentences about Open Forest and the plan on the page someplace.
+* Possible solution: Add “Special use permits” as the title of the page
 
 ## DETAILS PAGES
-* Pain point 4: Plain language needed for details page—use 'you' instead of third party 
-** Possible solution: Rewrite content to be more user friendly
+> Pain point 4: Plain language needed for details page—use 'you' instead of third party 
+* Possible solution: Rewrite content to be more user friendly
 
-* Pain point 5: Formula for number of service and permit days was very confusing to everyone who tried to understand the information presented
-** Possible solution: Possible use a small formula, or maybe a wizard to help users understand the fee
+> Pain point 5: Formula for number of service and permit days was very confusing to everyone who tried to understand the information presented
+* Possible solution: Possible use a small formula, or maybe a wizard to help users understand the fee
 
-* Pain point 6: Length of time the permit takes was not clear. Currently the screen says,   “'...after approval within 2 weeks" but not how long the approval will take
-** Possible solution: Suggest there is a general statement such as "Expect at least three weeks for approval and the delivery of your permit after your request is submitted to the Open Forest system" so they can plan
+> Pain point 6: Length of time the permit takes was not clear. Currently the screen says,   “'...after approval within 2 weeks" but not how long the approval will take
+* Possible solution: Suggest there is a general statement such as "Expect at least three weeks for approval and the delivery of your permit after your request is submitted to the Open Forest system" so they can plan
 
 ## LOGIN
-* Paint point 7: Some users were surprised when the page appeared (not all), so better context needed for user
-** Possible solution: Include some clue on the permit site in the graphical user interface that prepares them for the difference by bringing more of login.gov branding to the link
+> Paint point 7: Some users were surprised when the page appeared (not all), so better context needed for user
+* Possible solution: Include some clue on the permit site in the graphical user interface that prepares them for the difference by bringing more of login.gov branding to the link
 
 ## OPEN FOREST TEMPLATES
 * Pain point 8: Detail pages are more like a legal document. Should be more engaging.
